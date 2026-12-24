@@ -42,8 +42,8 @@
             <a target="_blank" href="https://github.com/Gabrick75/FlowFinance"><img src="https://img.shields.io/github/stars/Gabrick75/FlowFinance" alt="GitHub stars"/></a>
           </li>
           <li>
-            <a target="_blank" href="https://github.com/Gabrick75/LockScreenApp">LockScreenApp</a>：🦄 An app that locks the screen via a widget
-            <a target="_blank" href="https://github.com/Gabrick75/LockScreenApp"><img src="https://img.shields.io/github/stars/Gabrick75/LockScreenApp" alt="GitHub stars" /></a>
+            <a target="_blank" href="https://github.com/Gabrick75/fh2-recompiled">fh2-recompiled</a>：🚗 An Static recompilation of Forza Horizon 2 (Xbox 360) for Android
+            <a target="_blank" href="https://github.com/Gabrick75/fh2-recompiled"><img src="https://img.shields.io/github/stars/Gabrick75/fh2-recompiled" alt="GitHub stars" /></a>
           </li>
           <li>
             <a target="_blank" href="https://github.com/Gabrick75/TermuxMonitor">TermuxMonitor</a>：🤖 A code that helps monitor Android systems
